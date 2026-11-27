@@ -1,0 +1,28 @@
+.message-page {
+  padding: 96px 24px;
+  text-align: center;
+}
+
+.message-page h1 {
+  font-size: 40px;
+  color: var(--dark-gray);
+  margin-bottom: 12px;
+}
+
+.message-page p {
+  color: var(--dark-gray-3);
+  margin-bottom: 24px;
+}
+
+.message-page a {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+.message-page a:hover {
+  background: var(--tertiary);
+}

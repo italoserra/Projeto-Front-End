@@ -1,0 +1,109 @@
+.buy-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.buy-box__name {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-gray);
+  line-height: 1.25;
+}
+
+.buy-box__reference {
+  font-size: 12px;
+  color: var(--dark-gray-3);
+  margin-top: -8px;
+}
+
+.buy-box__rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buy-box__stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  background: var(--warning);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: var(--radius);
+}
+
+.buy-box__stars img {
+  width: 14px;
+  height: 14px;
+}
+
+.buy-box__reviews {
+  font-size: 14px;
+  color: var(--light-gray);
+}
+
+.buy-box__prices {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.buy-box__price,
+.buy-box__price-discount {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.buy-box__price--old {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--light-gray-2);
+  text-decoration: line-through;
+}
+
+.buy-box__description h2,
+.buy-box__option-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--light-gray);
+  margin-bottom: 8px;
+}
+
+.buy-box__description p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dark-gray-2);
+}
+
+.buy-box__buy {
+  margin-top: 8px;
+  width: 220px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: var(--warning);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.75px;
+  transition: filter 0.2s;
+}
+
+.buy-box__buy:hover {
+  filter: brightness(0.92);
+}
+
+@media (max-width: 600px) {
+  .buy-box__name {
+    font-size: 24px;
+  }
+
+  .buy-box__buy {
+    width: 100%;
+  }
+}
